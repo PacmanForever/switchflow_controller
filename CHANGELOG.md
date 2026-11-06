@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.16
+
+- Update installation instructions for the Home Assistant Marketplace.
+
 ## 0.4.15
 
 - Apply the startup grace period for unavailable configured entities whenever a controller runtime starts, including when Home Assistant is already running.

@@ -42,26 +42,17 @@ The integration UI is currently available in:
 
 ## Installation
 
-### Via HACS
+### Marketplace (formerly HACS)
 
-1. Make sure [HACS](https://hacs.xyz/) is installed.
-2. Open HACS and go to `Integrations`.
-3. Search for `SwitchFlow Controller` and open it.
-4. Select `Download` and restart Home Assistant when prompted.
-5. Go to `Settings` > `Devices & services` > `Add integration`, then search for `SwitchFlow Controller` to configure it.
+1. In Home Assistant 2026.11 or newer, go to **Settings** > **Marketplace**.
+2. Search for **SwitchFlow Controller** and select **Install**.
+3. Complete the setup flow that opens. If you close it, go to **Settings** > **Devices & services** > **Add integration** and search for **SwitchFlow Controller**.
 
-### If It Is Not Listed In HACS
-
-The default HACS catalog may take time to update. You can add the repository directly:
-
-1. In HACS, open the top-right menu and choose `Custom repositories`.
-2. Enter `https://github.com/PacmanForever/switchflow_controller` and select the `Integration` category.
-3. Add the repository, find `SwitchFlow Controller` in HACS, and select `Download`.
-4. Restart Home Assistant, then add the integration from `Settings` > `Devices & services`.
+On Home Assistant 2026.10 and older, search for **SwitchFlow Controller** in HACS.
 
 ### Manual
 
-If you do not use HACS, install it as a custom integration:
+If you prefer a manual installation, install it as a custom integration:
 
 1. Copy the `custom_components/switchflow_controller` folder from this repository into the `custom_components` directory in your Home Assistant configuration folder. Create `custom_components` if it does not exist.
 2. Restart Home Assistant.
