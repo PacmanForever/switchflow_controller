@@ -12,7 +12,7 @@ jobs:
       tested_version: ${{ steps.home_assistant_version.outputs.version }}
     strategy:
       matrix:
-        python-version: ["3.13"]
+        python-version: ["3.14"]
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -26,8 +26,10 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements-test.txt
-      - name: Upgrade Home Assistant and test plugin
-        run: pip install --upgrade homeassistant pytest-homeassistant-custom-component
+      - name: Upgrade test plugin
+        run: pip install --upgrade pytest-homeassistant-custom-component
+      - name: Upgrade Home Assistant
+        run: pip install --upgrade homeassistant
       - name: Capture tested Home Assistant version
         id: home_assistant_version
         run: echo "version=$(python -c 'from importlib.metadata import version; print(version("homeassistant"))')" >> "$GITHUB_OUTPUT"
@@ -35,7 +37,41 @@ jobs:
       - name: Run compatibility validation suite
         run: |
           python -m compileall custom_components tests
-          python -m pytest tests/unit/test_models.py tests/unit/test_storage_migrations.py tests/unit/test_storage.py tests/unit/test_manager.py tests/unit/test_config_flow_helpers.py tests/unit/test_controller_helpers.py tests/component/test_init.py tests/component/test_services.py tests/component/test_issues.py tests/component/test_config_flow.py tests/component/test_controller_runtime.py tests/component/test_alarm_notifications.py tests/component/test_illuminance_behavior.py tests/component/test_delayed_shutoff.py -q
+          python - <<'PY'
+          import homeassistant.components.logger as logger
+
+          if not hasattr(logger, "_clear_logger_overwrites"):
+              def _clear_logger_overwrites(_hass):
+                  raise RuntimeError(
+                      "The test plugin used a removed Home Assistant logger API"
+                  )
+
+              logger._clear_logger_overwrites = _clear_logger_overwrites
+
+          import pytest
+
+          raise SystemExit(
+              pytest.main(
+                  [
+                      "tests/unit/test_models.py",
+                      "tests/unit/test_storage_migrations.py",
+                      "tests/unit/test_storage.py",
+                      "tests/unit/test_manager.py",
+                      "tests/unit/test_config_flow_helpers.py",
+                      "tests/unit/test_controller_helpers.py",
+                      "tests/component/test_init.py",
+                      "tests/component/test_services.py",
+                      "tests/component/test_issues.py",
+                      "tests/component/test_config_flow.py",
+                      "tests/component/test_controller_runtime.py",
+                      "tests/component/test_alarm_notifications.py",
+                      "tests/component/test_illuminance_behavior.py",
+                      "tests/component/test_delayed_shutoff.py",
+                      "-q",
+                  ]
+              )
+          )
+          PY
 
   publish-tested-version:
     if: github.ref == 'refs/heads/main'
