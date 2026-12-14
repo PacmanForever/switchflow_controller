@@ -101,6 +101,10 @@ The global settings are:
 
 An **input helper** is an item you create in Home Assistant to hold a value or state, such as a virtual switch for night mode. You do not need to create one for a basic setup.
 
+![Shared SwitchFlow settings with smart and night mode selected and optional alarm settings left empty](docs/images/switchflow-global-settings.png)
+
+*Shared settings use demo entities; alarm-related settings are optional.*
+
 ### 2. Create a Controller
 
 After adding the integration, create a controller for each light or area. The setup guides you through three sections:
@@ -109,7 +113,21 @@ After adding the integration, create a controller for each light or area. The se
 2. **Motion and presence**: Select up to two sensors and choose when the light turns on and off.
 3. **Windows and doors**: Optionally select up to two opening sensors to use with your alarm.
 
+![Controller setup with a main light and night light selected](docs/images/switchflow-controller-lights.png)
+
+*The controller form uses synthetic hallway lights.*
+
 For your first controller, start with just the main light and one motion sensor. Make sure the controller is enabled, then enable **Turn on when motion/presence is detected**. This option is off by default, so you must enable it if you want the sensor to turn on the light.
+
+When configuring opening detection, select up to two window or door sensors. These sensors send an alarm notification and turn on the main light when the alarm is armed.
+
+![Window and door detection with one demo contact selected and the second sensor empty](docs/images/switchflow-controller-openings.png)
+
+*Opening detection is optional and uses a synthetic door contact.*
+
+![SwitchFlow Controller integration showing the configured demo controller](docs/images/switchflow-controller-list.png)
+
+*The integration page lists the configured hallway controller.*
 
 ### 3. Choose When the Light Turns Off
 
