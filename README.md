@@ -1,15 +1,15 @@
 # SwitchFlow Controller
 
 [![HACS][hacsbadge]][hacs]
-[![Version](https://img.shields.io/github/v/tag/PacmanForever/switchflow_controller?label=version)](https://github.com/PacmanForever/switchflow_controller/tags)
+[![Version](https://img.shields.io/github/v/tag/PacmanForever/switchflow_controller?label=Version)](https://github.com/PacmanForever/switchflow_controller/tags)
 [![Unit Tests](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_unit.yml/badge.svg)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_unit.yml)
 [![Component Tests](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_component.yml/badge.svg)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_component.yml)
-[![Validate HACS](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hacs.yml/badge.svg)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hacs.yml)
-[![Validate Hassfest](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hassfest.yml/badge.svg)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hassfest.yml)
-[![Home Assistant tested](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPacmanForever%2Fswitchflow_controller%2Fmain%2Fdocs%2Fhome_assistant_compatibility.json&query=%24.tested_version&suffix=%20tested&label=home%20assistant&color=blue)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml)
-[![Daily HA compatibility](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml/badge.svg?branch=main)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml)
+[![HACS Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/validate_hacs.yml?branch=main&label=HACS%20Validation)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hacs.yml)
+[![Hassfest Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/validate_hassfest.yml?branch=main&label=Hassfest%20Validation)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hassfest.yml)
+[![Home Assistant](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPacmanForever%2Fswitchflow_controller%2Fmain%2Fdocs%2Fhome_assistant_compatibility.json&query=%24.tested_version&suffix=%20tested&label=Home%20Assistant&color=blue)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml)
+[![Daily Home Assistant Compatibility](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/daily_compatibility.yml?branch=main&label=Daily%20Home%20Assistant%20Compatibility)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-![Coverage](https://img.shields.io/badge/coverage-%E2%89%A595%25-blue)
+![Coverage](https://img.shields.io/badge/Coverage-%E2%89%A595%25-blue)
 
 
 This integration helps you automatically turn lights or switches on and off when motion or presence is detected. For example, a hallway motion sensor can turn on the hallway light, which then turns off when the area is clear.
