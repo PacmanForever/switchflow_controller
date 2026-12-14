@@ -1,10 +1,10 @@
 # SwitchFlow Controller
 
-[![HACS][hacsbadge]][hacs]
+[![Marketplace Custom][marketplacebadge]][marketplace]
 [![Version](https://img.shields.io/github/v/tag/PacmanForever/switchflow_controller?label=Version)](https://github.com/PacmanForever/switchflow_controller/tags)
 [![Unit Tests](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_unit.yml/badge.svg)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_unit.yml)
 [![Component Tests](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_component.yml/badge.svg)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/tests_component.yml)
-[![HACS Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/validate_hacs.yml?branch=main&label=HACS%20Validation)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hacs.yml)
+[![Marketplace Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/validate_hacs.yml?branch=main&label=Marketplace%20Validation)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hacs.yml)
 [![Hassfest Validation](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/validate_hassfest.yml?branch=main&label=Hassfest%20Validation)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/validate_hassfest.yml)
 [![Home Assistant](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPacmanForever%2Fswitchflow_controller%2Fmain%2Fdocs%2Fhome_assistant_compatibility.json&query=%24.tested_version&suffix=%20tested&label=Home%20Assistant&color=blue)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml)
 [![Daily Home Assistant Compatibility](https://img.shields.io/github/actions/workflow/status/PacmanForever/switchflow_controller/daily_compatibility.yml?branch=main&label=Daily%20Home%20Assistant%20Compatibility)](https://github.com/PacmanForever/switchflow_controller/actions/workflows/daily_compatibility.yml)
@@ -193,5 +193,5 @@ Blueprint automations are not imported automatically. If you are replacing a blu
 
 For changes in each release, see [CHANGELOG.md](CHANGELOG.md). To report a problem, open an issue in the repository.
 
-[hacs]: https://hacs.xyz/
-[hacsbadge]: https://img.shields.io/badge/HACS-Custom-orange.svg
+[marketplace]: #marketplace-formerly-hacs
+[marketplacebadge]: https://img.shields.io/badge/Marketplace-Custom-orange.svg
